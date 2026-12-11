@@ -20,6 +20,8 @@
 [GitHub](https://github.com)
 [Сериал](https://lv.kinogo.ec/9101--v-poiskah-aljaski.html)
 [Уважение](https://www.tiktok.com/@memplakat/photo/7632358577377725717?is_from_webapp=1&sender_device=pc&web_id=7718069768900888071)
+
+НЕ ПРОТИВ ПОЗНАКОМИТЬСЯ [Телеграм](https://t.me/staasuw) 
 ## 5. Изображения
 ![Черный квадрат](https://upload.wikimedia.org/wikipedia/commons/d/dc/Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg)
 ![Мона Лиза](https://upload.wikimedia.org/wikipedia/commons/6/6a/Mona_Lisa.jpg)
